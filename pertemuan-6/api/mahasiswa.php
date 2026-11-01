@@ -53,7 +53,7 @@ switch ($method) {
     //search
     if (isset($_GET['search'])) {
 
-    $search = $_GET['search'];
+    $search = $_GET['search'] ?? "";
 
     $term = "%" . $search . "%";
 
